@@ -3,14 +3,15 @@
 .flag.s{width:26px;height:18px;border-radius:3px}
 
 /* Hero */
-.hero4{background:radial-gradient(700px 420px at 88% 12%,#e2d9ff,transparent 70%),radial-gradient(600px 380px at 0 100%,#efe9ff,transparent 70%),linear-gradient(180deg,#f6f3ff,#fff);padding:64px 0 84px;overflow:hidden}
-.hero4 .w{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-.hero4 .kick{display:flex;align-items:center;gap:8px;font:700 1.75rem/1 'Caveat',cursive;color:var(--blue);margin-bottom:18px}
-.hero4 h1{font-size:clamp(2.9rem,6.2vw,5.2rem);line-height:.98;letter-spacing:-.045em;margin-bottom:20px}
-.hero4 h1 .and{display:block;font-size:.36em;font-weight:800;letter-spacing:-.02em;color:var(--blue);margin-top:.5em;line-height:1.2}
-.hero4 .lead{margin-bottom:22px;max-width:46ch}
+.hero4{background:radial-gradient(700px 420px at 88% 12%,#e2d9ff,transparent 70%),radial-gradient(600px 380px at 0 100%,#efe9ff,transparent 70%),linear-gradient(180deg,#f6f3ff,#fff);padding:44px 0 52px;overflow:hidden}
+.hero4 .w{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.hero4 .kick{display:flex;align-items:center;gap:8px;font:700 1.75rem/1 'Caveat',cursive;color:var(--blue);margin-bottom:12px}
+.hero4 h1{font-size:clamp(2.4rem,4.4vw,3.7rem);line-height:1;letter-spacing:-.04em;margin-bottom:16px}
+.hero4 h1 .and{display:block;font-size:.38em;font-weight:800;letter-spacing:-.02em;color:var(--blue);margin-top:.5em;line-height:1.2}
+.hero4 .lead{margin-bottom:16px;max-width:52ch;font-size:1.05rem}
+.hero4 .facts{margin-bottom:20px}
 .hero4 .row{margin-top:0}
-.hv{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:440px;margin-left:auto;padding:18px 18px 46px}
+.hv{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:380px;margin-left:auto;padding:10px 10px 34px}
 .hv::before{content:"";position:absolute;inset:-6% -8%;border-radius:50%;background:radial-gradient(circle at 50% 40%,#fff 0,rgba(255,255,255,0) 62%),linear-gradient(160deg,#dcd2ff,#f4f0ff);z-index:0}
 .hv::after{content:"";position:absolute;right:-6px;top:8px;width:46px;height:46px;border-radius:50%;background:#ff8a3d;z-index:0;opacity:.9}
 .bub{position:relative;z-index:1;background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:14px;text-decoration:none;transition:.25s}
