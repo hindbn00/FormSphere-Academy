@@ -118,3 +118,8 @@ section[style*="--sky"]+section{padding-top:56px!important}
   .tbw{display:none}
   .tbr{gap:14px;flex:none}
 }
+
+/* Logo (hibou) */
+.logo img{width:54px;height:54px;object-fit:contain}
+.flogo img{background:#fff;border-radius:12px;padding:3px}
+@media(max-width:860px){.logo img{width:44px;height:44px}}
