@@ -102,3 +102,19 @@
 .ldet+section{padding-top:56px!important}
 section[style*="--sky"]+section{padding-top:56px!important}
 @media(max-width:860px){section[style*="--sky"]+section,.ldet+section{padding-top:36px!important}}
+
+/* Barre du haut */
+.topbar{background:var(--navy);color:#e6e1ff;font-size:.86rem;font-weight:500}
+.tb{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:40px;padding-top:6px;padding-bottom:6px}
+.tbt{font-weight:600}
+.tbr{display:flex;align-items:center;gap:22px}
+.tbr a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:#fff;font-weight:600}
+.tbr a:hover{color:#ffb37a}
+.tbr svg.i{width:17px;height:17px;color:#ff8a3d}
+@media(max-width:860px){
+  .topbar{font-size:.78rem}
+  .tb{gap:10px;min-height:36px}
+  .tbt{line-height:1.25}
+  .tbw{display:none}
+  .tbr{gap:14px;flex:none}
+}
